@@ -74,17 +74,19 @@ The following cleaning operations were performed:
 ```text
 yahoo-finance-stock-web-scraping/
 │
-├── notebooks/
-│   ├── 01_yahoo_finance_scraping.ipynb
-│   └── 02_data_cleaning.ipynb
+├── .gitignore
 │
-├── data/
-│   ├── raw/
-│   │   └── yahoo_finance_raw.xlsx
-│   │
-│   └── processed/
-│       └── yahoo_finance_cleaned.xlsx
+├── Yahoo_Finance.ipynb
+│   └── Web scraping notebook for collecting stock data
 │
-├── README.md
-├── requirements.txt
-└── .gitignore
+├── Cleaning_Yahoo_finance.ipynb
+│   └── Data cleaning and transformation notebook
+│
+├── Un-cleaned_Stock_dataset.xlsx
+│   └── Raw stock data collected from Yahoo Finance
+│
+├── Fully_Cleaned_Stock_Dataset.xlsx
+│   └── Final cleaned dataset ready for analysis
+│
+└── readme.md
+    └── Project documentation
